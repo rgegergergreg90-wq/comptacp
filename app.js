@@ -1,6 +1,6 @@
 // ── Configuration ──────────────────────────────────────────────
 // Remplacez cette URL par l'URL de déploiement de votre Apps Script
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxIe8eZYDgbUtuF2X4lz15M_e0RGD9Dt8XggMYE7ygBiCTPTQ20BHz3ZAXlR409rpQE/exec';
+const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwqfMdsAdBRiawQzoN7eWiZuNTLvTciCOsRJYohowbRIijW3filA5TZT-4NHLhq223p/exec';
 
 // ── État de l'application ───────────────────────────────────────
 let selectedActivity = null;
